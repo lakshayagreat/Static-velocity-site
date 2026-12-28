@@ -5,6 +5,11 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;
+}
+
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
@@ -115,6 +120,8 @@ body {
 
 /* Buttons */
 .cta-button {
+    display: inline-block;
+    text-decoration: none;
     background: #ff2d55;
     color: #fff;
     border: none;
@@ -256,19 +263,45 @@ body {
     border-color: #ff2d55;
 }
 
+.form-note {
+    min-height: 1.6em;
+    text-align: center;
+    color: #bbb;
+}
+
 /* Footer */
 .footer {
     background: #050505;
     padding: 30px 0;
     text-align: center;
-    color: #666;
+    color: #999;
     font-size: 0.9rem;
+}
+
+.footer a {
+    color: #ff2d55;
 }
 
 /* Responsive */
 @media (max-width: 768px) {
+    .navbar .container {
+        flex-direction: column;
+        justify-content: center;
+        height: auto;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
     .nav-links {
-        display: none;
+        gap: 14px;
+    }
+
+    .nav-links a {
+        font-size: 0.8rem;
+    }
+
+    html {
+        scroll-padding-top: 90px;
     }
 
     .hero h1 {
